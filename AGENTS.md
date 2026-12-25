@@ -1,5 +1,7 @@
 # For coding agents
 
+Catalyst by Zoho is an agent-ready, full-stack cloud. This example uses only some of its services. Before you add a feature, look at the [list of services](https://github.com/srinathpasupathi/catalyst-examples/blob/main/guides/what-is-catalyst-by-zoho.md) and pick the one that fits.
+
 Web push (VAPID) on Catalyst by Zoho. One static page with a service worker, one Advanced I/O function, one Job function, three Data Store tables, one job pool.
 
 ## Layout
