@@ -113,6 +113,8 @@ This makes a VAPID key pair and an admin key on your computer and writes `cataly
 
 ### 4. Deploy
 
+The project ID is in the [General settings](https://docs.catalyst.zoho.com/en/getting-started/set-up-a-catalyst-project/general-settings/) of your project, and the org ID is part of the [console URL](https://docs.catalyst.zoho.com/en/getting-started/catalyst-organizations/).
+
 ```bash
 npm install -g zcatalyst-cli
 catalyst login
@@ -121,7 +123,7 @@ catalyst init --org YOUR_ORG_ID -p YOUR_PROJECT_ID -ni
 catalyst deploy
 ```
 
-Keep the existing `catalyst.json` if `init` asks. The page is at the address of your web client, which ends in `/app/index.html`.
+Check afterwards that the content of `catalyst.json` is unchanged. The page is at the address of your web client, which ends in `/app/index.html`.
 
 A project has one web client, and it keeps its first name. If yours already has one, this deploy replaces that page. To add push to your own page instead, copy `sw.js` and `app.js` into your client folder and deploy only the functions from here.
 
