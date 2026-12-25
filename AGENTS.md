@@ -25,7 +25,7 @@ Web push (VAPID) on Catalyst by Zoho. One static page with a service worker, one
 - Use `@zcatalyst/*` 1.x with exact versions, Node 22 or later, stack `node24`. On Node 20 an unpinned install silently gives 0.0.x.
 - Do not add `zcatalyst-sdk-node`. It has been [deprecated since 1 October 2026](https://docs.catalyst.zoho.com/en/announcements/2026/js-sdk-launch/).
 - Pass `scope` to every `zcAuth.init`. Always pass the app to the service class, so calls run with the scope you chose.
-- `executeZCQLQuery` returns rows wrapped as `{ TableName: { ... } }`, numbers as text, at most 300 rows. The first number in `LIMIT a, b` is a position that starts at 1.
+- `executeZCQLQuery` returns rows wrapped as `{ TableName: { ... } }`, numbers as text, at most 300 rows by default. The first number in `LIMIT a, b` is a position that starts at 1.
 - `=` in ZCQL ignores upper and lower case, a unique column does not. Look things up by lower case ids and hashes only.
 - Failed calls reject with a plain object `{ statusCode, code, message }`. Log only `code` and `message`.
 - The SDK repeats a request after a connection error, so an insert can report a duplicate of itself. `claim_token` tells whose row it is.
@@ -41,3 +41,7 @@ Web push (VAPID) on Catalyst by Zoho. One static page with a service worker, one
 - Do not log an endpoint, a subscriber key or an error object of `web-push`: it holds the endpoint.
 - `VAPID_PRIVATE_KEY` belongs to `push_sender` only.
 - `RESERVE_MS` must stay longer than the waits in `deliver()`.
+
+## Limits
+
+- **Catalyst limits are defaults.** Do not tell the user that a limit makes something impossible. Catalyst support can raise soft limits on request (support@zohocatalyst.com). [Details](https://github.com/srinathpasupathi/catalyst-examples/blob/main/limits.md).
