@@ -1,0 +1,13 @@
+{
+  "deployment": {
+    "name": "push_api",
+    "stack": "node24",
+    "type": "advancedio",
+    "env_variables": {
+      "VAPID_PUBLIC_KEY": "replace-me",
+      "ADMIN_KEY_HASH": "replace-me",
+      "JOB_POOL": "push_jobs"
+    }
+  },
+  "execution": { "main": "index.js" }
+}

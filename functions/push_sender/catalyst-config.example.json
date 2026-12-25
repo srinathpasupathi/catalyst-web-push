@@ -1,0 +1,14 @@
+{
+  "deployment": {
+    "name": "push_sender",
+    "stack": "node24",
+    "type": "job",
+    "env_variables": {
+      "VAPID_PUBLIC_KEY": "replace-me",
+      "VAPID_PRIVATE_KEY": "replace-me",
+      "VAPID_SUBJECT": "mailto:you@example.com",
+      "JOB_POOL": "push_jobs"
+    }
+  },
+  "execution": { "main": "index.js" }
+}

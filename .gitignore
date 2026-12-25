@@ -1,0 +1,8 @@
+node_modules/
+.catalystrc
+.build/
+*.log
+.env
+REPO.json
+# Hold your admin key hash and your VAPID private key
+functions/*/catalyst-config.json

@@ -1,0 +1,13 @@
+{
+  "name": "push_sender",
+  "version": "1.0.0",
+  "private": true,
+  "main": "index.js",
+  "engines": { "node": ">=22" },
+  "dependencies": {
+    "@zcatalyst/auth": "1.0.1",
+    "@zcatalyst/datastore": "1.0.0",
+    "@zcatalyst/job-scheduling": "1.0.1",
+    "web-push": "4.0.0"
+  }
+}

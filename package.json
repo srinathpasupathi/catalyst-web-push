@@ -1,0 +1,14 @@
+{
+  "name": "catalyst-web-push",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Browser push notifications on Catalyst by Zoho",
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "setup": "npm ci --prefix functions/push_api && npm ci --prefix functions/push_sender",
+    "keys": "node scripts/new-keys.js",
+    "dev": "node dev/server.js",
+    "test": "node --test test/*.test.js"
+  }
+}

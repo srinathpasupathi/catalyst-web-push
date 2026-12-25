@@ -1,0 +1,10 @@
+{
+  "functions": {
+    "targets": ["push_api", "push_sender"],
+    "ignore": [],
+    "source": "functions"
+  },
+  "client": {
+    "source": "client"
+  }
+}
